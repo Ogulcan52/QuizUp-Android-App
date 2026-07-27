@@ -1,82 +1,82 @@
-***********************************************************
-Adı Soyadı: Oğulcan Karataş  
-Öğrenci Numarası: 262384025  
-***********************************************************
+# 📱 QuizUp Android
 
-# QuizUp Android Uygulaması - Kurulum ve Kullanım Rehberi
-
-Bu belge, Android Studio kullanılarak geliştirilen **QuizUp** uygulamasını bilgisayarınızda nasıl çalıştıracağınızı ve nasıl kullanacağınızı adım adım açıklamaktadır.
+QuizUp, **Kotlin** ve **Android Studio** kullanılarak geliştirilmiş bir mobil bilgi yarışması uygulamasıdır. Uygulama; kullanıcı kaydı ve girişi, kategori bazlı quizler, puanlama sistemi ve liderlik tablosu gibi özellikler sunmaktadır. Kullanıcı kimlik doğrulama ve verilerin saklanması için **Firebase Authentication** ve **Cloud Firestore** kullanılmıştır.
 
 ---
 
-## 📌 GEREKSİNİMLER
+## 🚀 Özellikler
 
-- Android Studio (son sürüm)
-- Java 8 veya üzeri
-- Minimum SDK: API 21 (Android 5.0)
--İnternet bağlantısı 
-
----
-
-## ⚙️ 1. Android Studio’yu Kurun
-
-Android Studio’yu aşağıdaki bağlantıdan indirip bilgisayarınıza kurun:  
-🔗 https://developer.android.com/studio?hl=tr
+* 🔐 Firebase Authentication ile kullanıcı kaydı ve girişi
+* 📚 Kategori bazlı bilgi yarışmaları
+* 🎯 Doğru cevaplara göre puanlama sistemi
+* 🏆 Liderlik tablosu
+* 📱 Modern ve kullanıcı dostu arayüz
+* ☁️ Firebase Cloud Firestore entegrasyonu
 
 ---
 
-## 📁 2. Proje Dosyasını Açın
+## 🛠️ Kullanılan Teknolojiler
 
-1. Size gönderilen `.zip` uzantılı proje dosyasını uygun bir klasöre çıkarın.
-2. Android Studio'yu açın.
-3. Ana ekranda **“Open”** veya **“Open Project”** seçeneğine tıklayın.
-4. Çıkardığınız klasör içindeki  uygulamanın  klasörünü seçin.
-5. Açılan uyarı penceresinde **“Trust Project”** veya **“Trust all files in this folder”** seçeneğini seçin.
-6. Eğer pencere seçimi sorulursa, **“This Window”** seçeneğini tıklayın.
-
----
-
-## ⏳ 3. Projenin Yüklenmesini Bekleyin
-
-İlk yüklemede bağımlılıkların ve eklentilerin inmesi zaman alabilir. Ortalama yükleme süresi 10-20 dakika arasında değişebilir.
+* Kotlin
+* Android Studio
+* Firebase Authentication
+* Cloud Firestore
+* Material Design
 
 ---
 
-## 📱 4. Sanal Cihaz (Emülatör) Oluşturun
+## 📋 Gereksinimler
 
-1. Sağ üstten 3. sıradaki **Device Manager** sekmesine tıklayın.
-2. Açılan pencerede **“+”** butonuna basarak **“Create Virtual Device”** seçin.
-3. Örneğin: **Pixel 8 Pro** modelini seçin → **Next** → uygun sistem görüntüsünü seçin → **Download** → **Finish**.
-
----
-
-## ▶️ 5. Uygulamayı Başlatın
-
-1. Android Studio üst menüsünden **yeşil çalıştır simgesine (▶️)** tıklayın ya da **Shift + F10** tuşlarına basın.
-
-
-## 🧪 6. Uygulama Kullanımı
-
-1. **Kayıt Olun**  
-   Yeni kullanıcı olarak e-posta ve şifre ile kayıt olun.
-
-2. **Giriş Yapın**  
-   Kaydolduğunuz bilgilerle giriş yaparak uygulamayı kullanmaya başlayın.
-
-3. **Quizleri Çözün**  
-   Kategori seçerek quizleri çözün. Her doğru cevaptan puan kazanırsınız.
-
-4. **Ana Sayfaya Dönün**  
-   Quiz tamamlandıktan sonra ana sayfaya yönlendirilirsiniz.
-
-5. **Liderlik Tablosuna Göz Atın**  
-   Alt menüden **Liderlik** sekmesine giderek sıralamanızı görüntüleyin ve rakiplerinizle yarışın!
+* Android Studio (Güncel sürüm)
+* Java 8 veya üzeri
+* Minimum SDK: API 21 (Android 5.0)
+* İnternet bağlantısı
 
 ---
 
-Not : Giriş yapmak için hesap oluşturmak istemiyorsanız deneme hesabı :
+## ⚙️ Kurulum
 
-Kullanıcı Adı: user
+### 1. Projeyi İndirin
 
-Şifre: 123456
+Bu repoyu klonlayın veya ZIP olarak indirip bilgisayarınıza çıkarın.
+
+```bash
+git clone https://github.com/KULLANICI_ADINIZ/QuizUp-Android.git
+```
+
+> **Not:** Yukarıdaki bağlantıyı kendi GitHub repository adresiniz ile güncelleyin.
+
+### 2. Android Studio'da Açın
+
+* Android Studio'yu açın.
+* **Open** veya **Open Project** seçeneğine tıklayın.
+* Proje klasörünü seçin.
+* Gerekirse **Trust Project** seçeneğini onaylayın.
+
+### 3. Gradle Senkronizasyonunu Bekleyin
+
+İlk açılışta Gradle bağımlılıkları indirilecektir. Bu işlem internet hızınıza bağlı olarak birkaç dakika sürebilir.
+
+### 4. Emülatör Oluşturun
+
+* **Device Manager** → **Create Virtual Device**
+* Örneğin **Pixel 8 Pro** modelini seçin.
+* Bir Android sistem görüntüsü indirip kurulumu tamamlayın.
+
+### 5. Uygulamayı Çalıştırın
+
+* Emülatörü seçin.
+* **Run (▶️)** butonuna tıklayın veya **Shift + F10** kısayolunu kullanın.
+
+---
+
+## 📱 Uygulamanın Kullanımı
+
+1. Yeni bir kullanıcı hesabı oluşturun.
+2. E-posta ve şifrenizle giriş yapın.
+3. Bir kategori seçerek quiz çözmeye başlayın.
+4. Doğru cevaplarla puan kazanın.
+5. Quiz tamamlandıktan sonra ana sayfaya dönün.
+6. **Liderlik** sekmesinden sıralamanızı görüntüleyin.
+
 
