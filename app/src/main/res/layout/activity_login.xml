@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ***********************************************************
+    Adı Soyadı: Oğulcan Karataş
+    Öğrenci numarası: 262384025
+    *********************************************************** " " "-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.LoginActivity"
+android:background="@mipmap/ic_launcher_background">
+    <!-- ScrollView: Dikey kaydırma sağlar, tüm içeriğin ekrana sığmasını garanti eder -->
+<ScrollView
+    android:layout_width="0dp"
+    android:layout_height="0dp"
+    android:fillViewport="true"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent"
+    android:gravity="center">
+    <!-- Ana içerik: Dikey LinearLayout içinde yer alıyor -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="15dp"
+        android:layout_marginTop="150dp">
+
+        <!-- Hoşgeldin mesajı -->
+        <TextView
+            android:textColor="@color/white"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="50dp"
+            android:textSize="24sp"
+            android:text="Seni tekrar aramızda görmekten\n             Mutluluk Duyarız"
+
+
+            />
+
+        <!-- Profil Fotoğrafı -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/pic"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginBottom="24dp"
+            android:padding="0dp"
+            android:src="@drawable/icon_account_circle"
+            android:scaleType="fitCenter"
+            app:shapeAppearanceOverlay="@style/circleImageview"
+            app:strokeColor="@color/white"
+            app:strokeWidth="2dp"
+            android:contentDescription="Profil fotoğrafı" />
+
+
+        <!-- Kullanıcı Adı -->
+        <EditText
+            android:id="@+id/editUsername"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kullanıcı Adı"
+
+            android:inputType="textPersonName"
+            android:layout_marginBottom="16dp"
+
+
+            android:textColor="@color/white"
+            android:backgroundTint="@color/grey"
+            android:textColorHint="@color/grey"
+            />
+
+        <!-- Şifre -->
+        <EditText
+            android:id="@+id/editPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Şifre"
+            android:inputType="textPassword"
+            android:layout_marginBottom="24dp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/grey"
+            android:textColorHint="@color/grey"/>
+
+        <!-- Giriş Butonu -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Giriş Yap" />
+        <!-- Kayıt ol yönlendirmesi (text) -->
+        <TextView
+            android:id="@+id/register.txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:layout_marginTop="10dp"
+            android:text="@string/register_prompt"/>
+
+
+
+
+
+    </LinearLayout>
+</ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+

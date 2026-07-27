@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ***********************************************************
+    Adı Soyadı: Oğulcan Karataş
+    Öğrenci numarası: 262384025
+    *********************************************************** " " "-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.RegisterActivity"
+    android:background="@mipmap/ic_launcher_background">
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:gravity="center">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="15dp"
+            android:layout_marginTop="150dp">
+
+            <!-- Karşılama metini -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Aramıza Hoşgeldiniz"
+                android:textStyle="bold"
+                android:textSize="30sp"
+                android:layout_marginBottom="20dp"
+                android:textColor="@color/white"
+
+
+                />
+
+            <!-- Profil Fotoğrafı -->
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/pic"
+                android:layout_width="200dp"
+                android:layout_height="200dp"
+                android:layout_marginBottom="24dp"
+                android:padding="0dp"
+                android:src="@drawable/icon_account_circle"
+                android:scaleType="fitCenter"
+                app:shapeAppearanceOverlay="@style/circleImageview"
+                app:strokeColor="@color/white"
+                app:strokeWidth="2dp"
+                android:contentDescription="Profil fotoğrafı" />
+
+
+            <!-- Kullanıcı Adı -->
+            <EditText
+                android:id="@+id/editUsername"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Kullanıcı Adı"
+                android:inputType="textPersonName"
+                android:layout_marginBottom="16dp"
+                android:backgroundTint="@color/grey"
+                android:textColorHint="@color/grey"
+                android:textColor="@color/white"
+                />
+
+            <!-- E-posta -->
+            <EditText
+                android:id="@+id/editEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="E-posta"
+                android:inputType="textEmailAddress"
+                android:layout_marginBottom="16dp"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/grey"
+                android:textColorHint="@color/grey"/>
+
+            <!-- Şifre -->
+            <EditText
+                android:id="@+id/editPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Şifre"
+                android:inputType="textPassword"
+                android:layout_marginBottom="24dp"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/grey"
+                android:textColorHint="@color/grey"/>
+
+            <!-- Giriş Butonu -->
+            <Button
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kayıt Ol" />
+
+
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

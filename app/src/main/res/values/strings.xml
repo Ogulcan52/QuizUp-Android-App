@@ -1,0 +1,6 @@
+<!--kayıt ol bölümündeki bağlantı linkinin dizaynı -->
+<resources>
+    <string name="app_name">QuizUp!</string>
+    <string name="register_prompt">Hesabınız yok mu? <b>Kayıt Olun</b></string>
+
+</resources>
